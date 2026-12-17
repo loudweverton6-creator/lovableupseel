@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#132b25" />
+  <meta name="description" content="Conheça a oferta complementar do seu pedido." />
+  <title>Oferta complementar</title>
+</head>
+<body>
+  <div id="app">
+    <header class="topbar">
+      <div class="topbar-inner">
+        <span class="brand"><span class="brand-mark" aria-hidden="true">+</span> <span id="brand"></span></span>
+        <span class="step">Oferta opcional</span>
+      </div>
+    </header>
+    <div id="previewBanner" class="preview" hidden>Modo demonstração — nenhuma cobrança será realizada.</div>
+    <main class="page">
+      <section class="intro">
+        <p class="eyebrow">UMA OFERTA COMPLEMENTAR PARA VOCÊ</p>
+        <h1 id="headline"></h1>
+        <p class="lead" id="subtitle"></p>
+      </section>
+      <section class="offer" aria-labelledby="productName">
+        <div class="visual">
+          <img id="productImage" alt="" hidden />
+          <div id="placeholder" class="mockup" aria-hidden="true">
+            <div class="halo"></div>
+            <div class="sheet sheet-back"></div>
+            <div class="sheet sheet-middle"></div>
+            <div class="sheet sheet-front">
+              <span class="sheet-logo">+</span>
+              <span class="sheet-name" id="mockupTitle"></span>
+              <div class="sheet-lines"><i></i><i></i><i></i></div>
+              <span class="sheet-footer">KIT COMPLEMENTAR</span>
+            </div>
+          </div>
+          <span id="imageCaption" class="image-caption">Apresentação ilustrativa</span>
+        </div>
+        <div class="offer-info">
+          <h2 id="productName"></h2>
+          <p id="description" class="description"></p>
+          <ul id="benefits" class="benefits"></ul>
+          <div class="price-block">
+            <span class="price-label">Pagamento único</span>
+            <p id="price" class="price"></p>
+          </div>
+          <button id="accept" class="cta" type="button">SIM, QUERO ADICIONAR <span aria-hidden="true">→</span></button>
+          <p class="payment-note">Você poderá revisar o pagamento antes de finalizar.</p>
+          <button id="decline" type="button" class="decline">Não, obrigado. Continuar sem a oferta.</button>
+          <p id="status" class="status" role="status" hidden></p>
+        </div>
+      </section>
+      <section class="faq" aria-label="Perguntas frequentes">
+        <h2>Perguntas frequentes</h2>
+        <details>
+          <summary>Preciso adquirir essa oferta?</summary>
+          <p>Não. É uma oferta opcional e você pode continuar sem adicioná-la.</p>
+        </details>
+        <details>
+          <summary>Como funciona o pagamento?</summary>
+          <p>Ao aceitar, você será encaminhado ao checkout para conferir o valor e concluir o pagamento. Nenhuma cobrança é feita nesta página.</p>
+        </details>
+      </section>
+    </main>
+    <footer>Oferta complementar · Todos os direitos reservados.</footer>
+  </div>
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>
